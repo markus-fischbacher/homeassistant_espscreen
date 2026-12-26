@@ -19,8 +19,9 @@ packages:
 external_components:
   - source:
       type: git
-      url: https://github.com/MaxGramser/homeassistant_espscreen.git
-      ref: ${GITHUB_REF}
+      # This branch only: the components come from the fork, so they match this package and change only with a rebase.
+      url: https://github.com/markus-fischbacher/homeassistant_espscreen.git
+      ref: panels
       path: components
     refresh: 0s
     components: [smart_display]
